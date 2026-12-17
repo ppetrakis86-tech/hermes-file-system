@@ -16,3 +16,6 @@ chroma_db/
 Thumbs.db
 # Sandbox and experiments (local only, may hold personal data; a demo version comes later)
 experiments/
+
+# Harness results (local)
+harness/out/
