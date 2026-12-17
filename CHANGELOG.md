@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-17: schema v3
+
+- New `schema/`: `memory.sql`, `auth.sql`, `test_schema.py` and a README with the design decisions.
+- SQLite becomes the source of truth for blocks; the vector index is derived and rebuildable.
+- Pin/resolution index, recall journal (day collects, night judges), learned retrieval state from the locked sandbox configuration.
+
+## 2026-12-17: harness
+
+- New `harness/`: checks whether a local model calls the memory tool natively, fills its arguments and judges the returned blocks.
+
 ## 2026-12-17: clean start
 
 - The repository history starts over from this commit.
