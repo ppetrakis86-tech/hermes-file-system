@@ -1,0 +1,14 @@
+Hermes File System (HFS)
+Copyright 2026 Petros Petrakis (https://github.com/ppetrakis86-tech)
+
+This product includes software and documentation developed by
+Petros Petrakis as part of the Hermes File System (HFS) project:
+https://github.com/ppetrakis86-tech/hermes-file-system
+
+The code is licensed under the Apache License, Version 2.0 (see LICENSE).
+The documentation, design documents and reports are licensed under the
+Creative Commons Attribution 4.0 International license (see LICENSE-DOCS.md).
+
+If you redistribute this work or a derivative of it, keep this NOTICE file
+(Apache License 2.0, section 4(d)) and credit the author as described in
+README.md ("How to credit").

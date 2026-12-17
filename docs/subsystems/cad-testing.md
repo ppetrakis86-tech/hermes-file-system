@@ -1,0 +1,10 @@
+- [stated] Δοκιμάζει πρώτα τον αλγόριθμο retrieval (CAD) + feedback loop αυτόνομα, όχι πάνω στην [private model] (UI/bridge/training data έχουν δικά τους προβλήματα)
+- [stated] Φάσεις: 1 εικονική (χειροποίητο corpus) → 2 με bge-m3 → 3 πάνω σε αντίγραφο της ChromaDB
+- [stated] Θέλει αρχείο αποτελεσμάτων/δοκιμών στο project doc "[FO]algorithm Cad and feedback loop testings"
+- [stated] Τρέχει τα tests στο σπίτι, στο Ollama του
+- [stated] Phase 3 (14/10): build the external pieces (neighbour graph, temp tables) in the test before full integration; phase 4 = fully wired network with real tests
+- [stated] Going with one edge table with a `kind` column (structural / usage layers) rather than separate tables
+- [stated] Plans to update [private model]/state + log for phase 2 on Sunday if usage allows
+- [stated] Τα QRY σήμερα τα βγάζει το σύστημα αποσπώντας λέξεις από την ερώτηση· η [private model] θα εκπαιδευτεί να τα γράφει (γι' αυτό ξεκίνησαν από τον αλγόριθμο) — έχει Excel με το πώς περίπου θα είναι
+- [stated] Το QRY θα είναι μικρή κρίση, όχι σκέτες λέξεις: semantic (π.χ. «[lore name]») + χρονική (π.χ. «χθες») + συναισθηματική (π.χ. sadness) αναζήτηση· χρόνος και tags από την SQL, μαζί με τα κλειδιά των ID
+- [stated] Ανοιχτό κενό: δεν έχει οριστεί πώς γίνεται η αόριστη χρονική αναζήτηση (π.χ. «τι είχαμε πει για την ιστορία της [private world lore]»)

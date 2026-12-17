@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.env
+venv/
+
+# ChromaDB local data
+chroma_db/
+*.db
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+# Sandbox and experiments (local only, may hold personal data; a demo version comes later)
+experiments/

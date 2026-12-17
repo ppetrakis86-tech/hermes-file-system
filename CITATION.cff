@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use HFS or build on its ideas, please cite it as below."
+type: software
+title: "Hermes File System (HFS)"
+abstract: "A continuous, live memory system for local AI models, with emotional weighting and learned forgetting."
+authors:
+  - family-names: Petrakis
+    given-names: Petros
+    alias: ppetrakis86-tech
+repository-code: "https://github.com/ppetrakis86-tech/hermes-file-system"
+license: Apache-2.0
+date-released: 2026-12-17
+keywords:
+  - memory
+  - local-ai
+  - llm
+  - retrieval
+  - emotional-tagging
+  - selective-forgetting
